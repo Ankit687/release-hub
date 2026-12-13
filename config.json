@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-13T09:36:46.910Z",
+  "adminPasscodeHash": "pbkdf2$200000$ee2ed2e68f11cb5099a4b26e78b86f57$f1ead0f335461aad3b402618b94829d54f81226c47ddd7babd9057d89dfa3d32",
+  "familyPasscodeHash": "pbkdf2$200000$4584e70f1120a178e64f4275444e2319$3346ac3a3cde9952d2c3132b642eb2ed8d6d5ec1a878c62277e8e24eb09538b3",
+  "android": {
+    "unityAdsEnabled": true,
+    "startIoAdsEnabled": false
+  }
+}
